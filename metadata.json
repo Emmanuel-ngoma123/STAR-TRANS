@@ -1,0 +1,6 @@
+{
+  "name": "STAR TRANS",
+  "description": "Plateforme digitale de réservation de billets interurbains en RDC, gestion de flotte, suivi de colis et tableau de bord de direction, accompagnée de l'audit comparatif de MULYKAP SARL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
